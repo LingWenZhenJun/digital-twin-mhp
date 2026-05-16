@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: production-twin-core
+  datasource:
+    url: jdbc:postgresql://localhost:5432/digital_twin_db
+    username: postgres
+    password: skler0z
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true

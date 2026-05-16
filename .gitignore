@@ -1,0 +1,26 @@
+# === Spring Boot / Java ===
+target/
+*.class
+.idea/
+*.iml
+.mvn/wrapper/maven-wrapper.jar
+
+# === Flutter / Dart ===
+.dart_tool/
+build/
+.pub-cache/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# === ОС та редактори ===
+.DS_Store
+.vscode/
